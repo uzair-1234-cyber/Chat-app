@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NexChat</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+
+<body>
+
+
+<div class="app">
+
+
+<!-- Sidebar -->
+
+<aside class="sidebar">
+
+
+<div class="logo">
+
+<i class="fa-solid fa-comments"></i>
+
+<h2>NexChat</h2>
+
+</div>
+
+
+
+<div class="search">
+
+<i class="fa fa-search"></i>
+
+<input type="text" placeholder="Search">
+
+</div>
+
+
+
+
+
+<div class="chat-list">
+
+
+<div class="chat active">
+
+<div>
+
+<h4>Group Chat</h4>
+
+<p>All members</p>
+
+</div>
+
+</div>
+
+
+</div>
+
+
+
+
+
+<!-- Notification Box -->
+
+<div class="notifications">
+
+
+<h3>
+
+<i class="fa-solid fa-bell"></i>
+
+Notifications
+
+</h3>
+
+
+
+<div id="notificationList">
+
+</div>
+
+
+
+</div>
+
+
+
+
+</aside>
+
+
+
+
+
+
+<!-- Chat Section -->
+
+
+<section class="chat-box">
+
+
+
+
+
+<header>
+
+
+<div class="user">
+
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdAqr0JQJrZu3DM8f0ze2auyXZw2vfcHkuX_UfWp7iBg&s=10">
+
+
+<div>
+
+<h3>Group</h3>
+
+<span>Online</span>
+
+</div>
+
+
+</div>
+
+
+
+
+<div class="icons">
+
+<i class="fa fa-phone"></i>
+
+<i class="fa fa-video"></i>
+
+<i class="fa fa-ellipsis-v"></i>
+
+</div>
+
+
+
+</header>
+
+
+
+
+
+
+
+<!-- Messages -->
+
+<div id="messages">
+
+
+</div>
+
+
+
+
+
+<!-- Typing -->
+
+<div class="typing">
+
+<span id="typingIndicator"></span>
+
+</div>
+
+
+
+
+
+
+<footer>
+
+
+<button>
+
+<i class="fa-regular fa-face-smile"></i>
+
+</button>
+
+
+
+
+
+<input
+
+id="message"
+
+type="text"
+
+placeholder="Type your message..."
+
+>
+
+
+
+
+
+
+<button>
+
+<i class="fa-solid fa-paperclip"></i>
+
+</button>
+
+
+
+
+
+<button id="send">
+
+<i class="fa-solid fa-paper-plane"></i>
+
+</button>
+
+
+
+
+
+</footer>
+
+
+
+
+
+</section>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<script src="/socket.io/socket.io.js"></script>
+
+<script src="script.js"></script>
+
+
+</body>
+
+
+</html>
